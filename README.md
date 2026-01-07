@@ -1,16 +1,23 @@
-# trizion
+# Car Rental Booking App (Flutter)
 
-A new Flutter project.
+## Description
+A simple multi-screen Flutter application demonstrating a car rental booking flow using mock data and Provider state management.
 
-## Getting Started
+## Features
+- Mock login
+- Car listing using local data
+- Car details page
+- Booking form
+- Booking confirmation screen
 
-This project is a starting point for a Flutter application.
+## State Management
+Provider
 
-A few resources to get you started if this is your first Flutter project:
+## How to Run
+1. Clone the repository
+2. Run `flutter pub get`
+3. Run `flutter run`
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Notes
+- No backend integration
+- Clean architecture and scalable structure
